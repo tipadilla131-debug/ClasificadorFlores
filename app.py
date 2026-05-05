@@ -2,6 +2,7 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import sklearn
 
 # Título de la aplicación
 st.title('Predicción de Especies de Flores Iris')
